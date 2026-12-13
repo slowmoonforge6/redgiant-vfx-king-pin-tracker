@@ -66,3 +66,4 @@ Yes, set the clip frame rate in the project panel before solving so tracker timi
 Redgiant Vfx King Pin Tracker is a Windows application referenced here for onboarding only. Redgiant and related marks belong to their respective owners.
 
 <!-- m:fb6e051589 -->
+
